@@ -161,6 +161,16 @@ textarea{min-height:84px;resize:vertical}
 section[id],#signup{scroll-margin-top:84px}
 @media(max-width:900px){.materials-panel{grid-template-columns:1fr;gap:24px}}
 
+.memo-sec{padding-top:0}
+.memo-panel{background:linear-gradient(150deg,#0b2a4a,#0a5a63);color:#fff;border-radius:34px;padding:clamp(28px,5vw,48px);box-shadow:var(--shadow);display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center}
+.memo-panel h2{color:#fff;font-size:clamp(27px,4.4vw,42px)}
+.memo-sub{color:#d7e9ef;font-size:clamp(17px,2.4vw,21px);font-weight:700;margin:16px 0 0}
+.memo-sub+.memo-sub{margin-top:6px}
+.memo-btns{display:grid;gap:14px}
+.memo-btns .btn{width:100%;min-height:64px;font-size:17px;padding:18px 22px;text-align:center}
+.memo-panel .link-hint{color:#cfe4ec;margin:0}
+@media(max-width:900px){.memo-panel{grid-template-columns:1fr;gap:24px}}
+
 footer{padding:44px 0 48px;color:var(--muted);font-size:15px}
 .foot-in{display:flex;flex-wrap:wrap;gap:14px 34px;align-items:center;justify-content:space-between}
 footer b{color:var(--ink);font-family:"Unbounded",sans-serif;letter-spacing:.04em}
@@ -391,6 +401,26 @@ footer a{font-weight:800;color:var(--teal);text-decoration:none;padding:6px 0;di
               <button type="button" class="copy-link-btn" data-copy="https://drive.google.com/file/d/1xueD3SgcKh1Gfq9RRH2wlDI_uPNbKOKg/view" data-i18n="copyLink">Скопировать ссылку</button>
             </div>
           </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="memo-sec" id="memo">
+    <div class="wrap">
+      <div class="memo-panel">
+        <div>
+          <h2>Қазақстанға көшпес бұрын құжаттар</h2>
+          <p class="memo-sub">Документы до переезда в Казахстан</p>
+          <p class="memo-sub">搬到哈萨克斯坦前的文件</p>
+        </div>
+        <div class="memo-btns">
+          <a class="btn btn-orange" href="https://drive.google.com/file/d/18BDHocqWyNwZx7-jjZ5rwipQ3OF1JyHg/view?usp=drivesdk">📄 PDF жүктеу / Скачать памятку PDF / 下载 PDF</a>
+          <div class="link-fallback on-dark">
+            <a class="link-text" href="https://drive.google.com/file/d/18BDHocqWyNwZx7-jjZ5rwipQ3OF1JyHg/view?usp=drivesdk">https://drive.google.com/file/d/18BDHocqWyNwZx7-jjZ5rwipQ3OF1JyHg/view?usp=drivesdk</a>
+            <button type="button" class="copy-link-btn" data-copy="https://drive.google.com/file/d/18BDHocqWyNwZx7-jjZ5rwipQ3OF1JyHg/view?usp=drivesdk" data-i18n="copyLink">Скопировать ссылку</button>
+          </div>
+          <p class="link-hint" data-i18n="linkHint">Если кнопка не открылась — нажмите «Скопировать ссылку» и вставьте ссылку в браузер.</p>
         </div>
       </div>
     </div>
