@@ -199,6 +199,50 @@ footer a{font-weight:800;color:var(--green2);text-decoration:none;padding:6px 0;
 @media(max-width:900px){.wa-float{display:none}}
 .bottom-cta{box-shadow:0 -10px 34px rgba(11,61,46,.14)}
 .bottom-cta .btn-wa{flex:1.25}
+/* level test */
+#test-card{scroll-margin-top:88px}
+.test-card{background:var(--paper);border:1.5px solid var(--line);border-radius:36px;box-shadow:var(--shadow);padding:clamp(26px,4.5vw,48px);max-width:880px;margin:0 auto}
+.test-langs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:8px}
+.test-lang{border:2px solid var(--line);background:var(--bg);border-radius:24px;padding:26px 16px;cursor:pointer;text-align:center;transition:border-color .2s,transform .2s;min-height:128px}
+.test-lang:hover{border-color:var(--green2);transform:translateY(-2px)}
+.test-lang .flag{font-size:34px;display:block;margin-bottom:8px}
+.test-lang b{font-size:20px;display:block;color:var(--ink)}
+.test-lang span{color:var(--muted);font-size:14px;font-weight:600}
+@media(max-width:640px){.test-langs{grid-template-columns:1fr}.test-lang{min-height:0;padding:20px 16px}}
+.test-top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:14px}
+.test-top .tl{font-weight:900;font-size:18px}
+.test-top .qc{margin-left:auto;font-weight:800;color:var(--muted);font-size:15px}
+.progress{height:12px;background:var(--soft);border-radius:999px;overflow:hidden;margin-bottom:30px}
+.progress i{display:block;height:100%;background:linear-gradient(90deg,var(--green2),var(--orange2));border-radius:999px;transition:width .4s cubic-bezier(.2,.7,.2,1)}
+.test-q{font-size:clamp(22px,3.6vw,30px);font-weight:800;line-height:1.3;margin-bottom:26px}
+.test-opts{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.test-opt{border:2px solid var(--line);background:#fff;border-radius:18px;padding:18px 20px;font-size:18px;font-weight:700;text-align:left;cursor:pointer;min-height:64px;color:var(--ink);transition:border-color .15s,background .15s}
+.test-opt:hover{border-color:var(--green2);background:var(--soft)}
+.test-opt.sel{border-color:var(--green2);background:var(--soft)}
+@media(max-width:640px){.test-opts{grid-template-columns:1fr}}
+.test-back{margin-top:24px;border:0;background:transparent;font-weight:800;color:var(--muted);cursor:pointer;padding:12px 6px;min-height:48px;font-size:16px}
+.test-back:hover{color:var(--ink)}
+.result-head{display:flex;gap:26px;align-items:center;flex-wrap:wrap}
+.score-ring{flex:none;width:132px;height:132px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;text-align:center}
+.score-ring b{font-size:40px;line-height:1;display:block;color:var(--lime)}
+.score-ring span{font-size:13px;font-weight:700;color:#cfe0d6}
+.result-head h3{font-size:clamp(26px,4vw,38px)}
+.result-head p{color:var(--muted);margin:10px 0 0;max-width:520px;font-size:16.5px}
+.course-rec{margin-top:28px;background:var(--soft);border-radius:24px;padding:26px}
+.course-rec .cr-eye{font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--green2)}
+.course-rec h4{margin:8px 0 6px;font-size:clamp(22px,3.4vw,30px);line-height:1.15}
+.course-rec p{margin:0;color:#33473d;font-weight:600}
+.result-actions{display:grid;gap:14px;margin-top:26px}
+.result-actions .btn{width:100%;min-height:62px}
+.review{margin-top:34px}
+.review h4{font-size:21px;margin:0 0 16px}
+.review-item{display:flex;gap:14px;padding:16px 4px;border-top:1.5px solid var(--line);align-items:flex-start}
+.review-item .mark{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:15px}
+.review-item .ok{background:#dcf2e3;color:#137a3f}
+.review-item .no{background:#fde3d7;color:#b23c06}
+.review-item .rq{font-weight:700}
+.review-item .ra{color:var(--muted);font-size:15px}
+.review-item .ra b{color:var(--ink)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
@@ -207,6 +251,7 @@ footer a{font-weight:800;color:var(--green2);text-decoration:none;padding:6px 0;
   <a class="logo" href="#top"><span class="mark">Q</span><span><b>QADAM</b><small data-i="logoSub">оқу орталығы</small></span></a>
   <nav class="nav">
     <a href="#courses" data-i="navCourses">Курстар</a>
+    <a href="#test" data-i="navTest">Деңгей тесті</a>
     <a href="#why" data-i="navWhy">Неге Qadam</a>
     <a href="#faq" data-i="navFaq">Сұрақтар</a>
     <a href="#materials" data-i="navMat">Материалдар 🔒</a>
@@ -228,6 +273,7 @@ footer a{font-weight:800;color:var(--green2);text-decoration:none;padding:6px 0;
     <div class="hero-cta">
       <a class="btn btn-o" href="#signup" data-i="heroCta">Тегін сынақ сабаққа жазылу</a>
       <a class="btn btn-wa wa-link" target="_blank" rel="noopener" href="https://wa.me/77763335623" data-i="waBtn">💬 WhatsApp арқылы жазылу</a>
+      <a class="btn btn-w" href="#test" data-i="heroTest">🎯 Деңгейімді тексеру — 2 минут</a>
     </div>
     <ul class="hero-facts">
       <li>🎁 <span data-i="f1">Алғашқы сынақ сабақ — тегін</span></li>
@@ -418,6 +464,55 @@ footer a{font-weight:800;color:var(--green2);text-decoration:none;padding:6px 0;
       <details><summary data-i="q7">Қанша тұрады?</summary><p data-i="a7">Құнын сынақ сабақ пен деңгей диагностикасынан кейін жеке айтамыз; бөліп төлеу бар.</p></details>
       <details><summary data-i="q8">Қашан басталады?</summary><p data-i="a8">Жаңа топ 2027 жылғы 11 қаңтарда басталады, өтінімдер 9 қаңтарға дейін, сынақ сабақтар 10 қаңтарда.</p></details>
       <details><summary data-i="q9">Үй тапсырмасы көп пе?</summary><p data-i="a9">Жоқ: дауыспен 5 фраза, күніне шамамен 10 минут.</p></details>
+    </div>
+  </div></section>
+
+  <section id="test"><div class="wrap">
+    <div class="sec-head reveal" style="text-align:center">
+      <span class="eyebrow" data-i="testEye">Деңгейді тексеру</span>
+      <h2><span data-i="testT1">Деңгейіңізді</span> <span class="o" data-i="testT2">2 минутта біліңіз</span></h2>
+      <p class="lead" style="margin:16px auto 0" data-i="testLead">12 сұрақ — жеңілден күрделіге. Сайт жауаптарды өзі есептеп, деңгейіңізді анықтайды және сізге сәйкес толық курсты таңдап береді.</p>
+    </div>
+    <div class="test-card reveal" id="test-card">
+      <div id="test-start">
+        <p class="test-q" style="text-align:center" data-i="testChoose">Қай тілді тексереміз?</p>
+        <div class="test-langs">
+          <button type="button" class="test-lang" data-test-lang="ru"><span class="flag">🇷🇺</span><b>Русский язык</b><span data-i="testRuSub">A0–B2 · 12 сұрақ</span></button>
+          <button type="button" class="test-lang" data-test-lang="en"><span class="flag">🇬🇧</span><b>English</b><span data-i="testEnSub">A0–B2 · 12 сұрақ</span></button>
+          <button type="button" class="test-lang" data-test-lang="zh"><span class="flag">🇨🇳</span><b>中文 · Қытай тілі</b><span data-i="testZhSub">HSK1–HSK5 · 12 сұрақ</span></button>
+        </div>
+      </div>
+      <div id="test-quiz" hidden>
+        <div class="test-top"><span class="tl" id="test-lang-name"></span><span class="qc" id="test-qcount"></span></div>
+        <div class="progress"><i id="test-progress" style="width:0%"></i></div>
+        <p class="test-q" id="test-question"></p>
+        <div class="test-opts" id="test-options"></div>
+        <button type="button" class="test-back" id="test-back" data-i="testBack">← Артқа</button>
+      </div>
+      <div id="test-result" hidden>
+        <div class="result-head">
+          <div class="score-ring"><div><b id="res-score"></b><span data-i="resOf">12 сұрақтан</span></div></div>
+          <div>
+            <h3 id="res-level"></h3>
+            <p id="res-explain"></p>
+          </div>
+        </div>
+        <div class="course-rec">
+          <span class="cr-eye" data-i="resCourseEye">Сізге таңдалған курс</span>
+          <h4 id="res-course"></h4>
+          <p id="res-course-info"></p>
+        </div>
+        <div class="result-actions">
+          <label><span data-i="resName">Атыңыз (міндетті емес)</span><input id="res-name" type="text" autocomplete="name" data-i-ph="fNamePh" placeholder="Мысалы, Арман"></label>
+          <a class="btn btn-wa" id="res-send" href="https://wa.me/77763335623" data-i="resSend">💬 Нәтижені WhatsApp-қа жіберу</a>
+          <button type="button" class="btn btn-w" id="res-retake" data-i="resRetake">↻ Қайта тапсыру</button>
+          <p class="form-note" data-i="resNote">Батырма дайын мәтінмен WhatsApp-ты ашады — тек «жіберу» басасыз. Мұғалім нәтижені көріп, тегін сынақ сабаққа шақырады.</p>
+        </div>
+        <div class="review">
+          <h4 data-i="resReview">Жауаптарыңызды тексеріңіз</h4>
+          <div id="res-review-list"></div>
+        </div>
+      </div>
     </div>
   </div></section>
 
@@ -687,6 +782,7 @@ function setLang(l){
   document.querySelectorAll("[data-i-ph]").forEach(function(el){var k=el.getAttribute("data-i-ph");if(T[l][k])el.placeholder=T[l][k]});
   document.querySelectorAll(".langs button").forEach(function(b){b.classList.toggle("on",b.getAttribute("data-lang")===l)});
   updateWa();
+  if(typeof renderTest==="function")renderTest();
 }
 document.querySelectorAll(".langs button").forEach(function(b){b.addEventListener("click",function(){setLang(b.getAttribute("data-lang"))})});
 document.querySelectorAll("[data-course]").forEach(function(a){a.addEventListener("click",function(){document.getElementById("f-course").value=a.getAttribute("data-course");updateWa()})});
@@ -702,6 +798,162 @@ if("IntersectionObserver" in window){
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
   document.querySelectorAll(".reveal").forEach(function(el){io.observe(el)});
 }else{document.querySelectorAll(".reveal").forEach(function(el){el.classList.add("in")})}
+/* ===== level test ===== */
+Object.assign(T.kk,{navTest:"Деңгей тесті",heroTest:"🎯 Деңгейімді тексеру — 2 минут",testEye:"Деңгейді тексеру",testT1:"Деңгейіңізді",testT2:"2 минутта біліңіз",testLead:"12 сұрақ — жеңілден күрделіге. Сайт жауаптарды өзі есептеп, деңгейіңізді анықтайды және сізге сәйкес толық курсты таңдап береді.",testChoose:"Қай тілді тексереміз?",testRuSub:"A0–B2 · 12 сұрақ",testEnSub:"A0–B2 · 12 сұрақ",testZhSub:"HSK1–HSK5 · 12 сұрақ",testBack:"← Артқа",resOf:"12 сұрақтан",resCourseEye:"Сізге таңдалған курс",resName:"Атыңыз (міндетті емес)",resSend:"💬 Нәтижені WhatsApp-қа жіберу",resRetake:"↻ Қайта тапсыру",resNote:"Батырма дайын мәтінмен WhatsApp-ты ашады — тек «жіберу» басасыз. Мұғалім нәтижені көріп, тегін сынақ сабаққа шақырады.",resReview:"Жауаптарыңызды тексеріңіз",
+qCount:"{n}-сұрақ, барлығы 12",yourAns:"Сіздің жауабыңыз",correctAns:"Дұрыс жауап",tlnRu:"Орыс тілі",tlnEn:"Ағылшын тілі",tlnZh:"Қытай тілі 中文",
+courseTpl:"{lang} — {level}, 2 ай",courseInfo:"Кешке 17:00–21:00 Алматыда (Шарипов к-сі 92, 2-қабат) немесе онлайн. Алғашқы сынақ сабақ — тегін, 30–40 минут.",
+lvlA0:"A0 — нөлден бастау",lvlA1:"A1 — бастапқы",lvlA2:"A2 — элементарлық",lvlB1:"B1 — орта",lvlB2:"B2 — ортадан жоғары",
+lvlH0:"HSK1-ге дейін — нөлден бастау",lvlH1:"HSK1 — бастапқы",lvlH2:"HSK2 — элементарлық",lvlH3:"HSK3 — орта",lvlH4:"HSK4 — ортадан жоғары",lvlH5:"HSK5 — жоғары",
+exp0:"Сіз әлі бастау сатысындасыз — бұл қалыпты. Курс нөлден, өміріңізге керек алғашқы фразалардан басталады.",exp1:"Негіз бар: қарапайым сөздер мен фразаларды білесіз. Енді жүйелі түрде сөйлеуді үйренетін кез келді.",exp2:"Күнделікті тақырыптарда түсінесіз және жауап бере аласыз. Келесі қадам — еркін әрі сенімді сөйлеу.",exp3:"Жақсы негіз: көп жағдайда өзіңізді түсіндіре аласыз. Курста сөйлеу мен грамматиканы күшейтеміз.",exp4:"Сенімді деңгей: күрделі тақырыптарды да талқылай аласыз. Курста еркіндік пен дәлдікті арттырамыз.",exp5:"Өте жоғары деңгей. Курста күрделі мәтіндер мен еркін сөйлеуді шыңдаймыз.",
+mTest:"Сәлеметсіз бе! Qadam сайтында деңгей тесті тапсырдым.",mTestLang:"Тест тілі",mScore:"Балл",mLevel:"Деңгей",mRecCourse:"Таңдалған курс",mAnswers:"Жауаптарым",mCorrect:"дұрыс жауап"});
+Object.assign(T.ru,{navTest:"Тест уровня",heroTest:"🎯 Проверить мой уровень — 2 минуты",testEye:"Проверка уровня",testT1:"Узнайте свой уровень",testT2:"за 2 минуты",testLead:"12 вопросов — от простого к сложному. Сайт сам посчитает ответы, определит ваш уровень и подберёт полноценный курс именно под вас.",testChoose:"Какой язык проверяем?",testRuSub:"A0–B2 · 12 вопросов",testEnSub:"A0–B2 · 12 вопросов",testZhSub:"HSK1–HSK5 · 12 вопросов",testBack:"← Назад",resOf:"из 12 вопросов",resCourseEye:"Курс, подобранный для вас",resName:"Ваше имя (необязательно)",resSend:"💬 Отправить результат в WhatsApp",resRetake:"↻ Пройти ещё раз",resNote:"Кнопка откроет WhatsApp с готовым сообщением — останется нажать «отправить». Учитель увидит результат и пригласит на бесплатный пробный урок.",resReview:"Проверьте свои ответы",
+qCount:"Вопрос {n} из 12",yourAns:"Ваш ответ",correctAns:"Правильный ответ",tlnRu:"Русский язык",tlnEn:"Английский язык",tlnZh:"Китайский язык 中文",
+courseTpl:"{lang} — {level}, 2 месяца",courseInfo:"Вечером 17:00–21:00 в Алматы (ул. Шарипова 92, этаж 2, вход слева) или онлайн. Первый пробный урок — бесплатно, 30–40 минут.",
+lvlA0:"A0 — с нуля",lvlA1:"A1 — начальный",lvlA2:"A2 — элементарный",lvlB1:"B1 — средний",lvlB2:"B2 — выше среднего",
+lvlH0:"До HSK1 — с нуля",lvlH1:"HSK1 — начальный",lvlH2:"HSK2 — элементарный",lvlH3:"HSK3 — средний",lvlH4:"HSK4 — выше среднего",lvlH5:"HSK5 — высокий",
+exp0:"Вы пока в самом начале — это нормально. Курс начнётся с нуля, с первых фраз для вашей жизни.",exp1:"База есть: вы знаете простые слова и фразы. Теперь пора системно учиться говорить.",exp2:"Вы понимаете и отвечаете на повседневные темы. Следующий шаг — говорить свободно и уверенно.",exp3:"Хорошая база: в большинстве ситуаций вы можете объясниться. На курсе усилим речь и грамматику.",exp4:"Уверенный уровень: вы можете обсуждать и сложные темы. На курсе добавим свободы и точности.",exp5:"Очень высокий уровень. На курсе отточим сложные тексты и свободную речь.",
+mTest:"Здравствуйте! Я прошёл(ла) тест уровня на сайте Qadam.",mTestLang:"Язык теста",mScore:"Балл",mLevel:"Уровень",mRecCourse:"Подобранный курс",mAnswers:"Мои ответы",mCorrect:"правильный ответ"});
+Object.assign(T.zh,{navTest:"水平测试",heroTest:"🎯 测试我的水平 — 2 分钟",testEye:"水平测试",testT1:"2 分钟",testT2:"测出你的水平",testLead:"12 道题，从易到难。网站会自动计算答案，确定你的水平，并为你挑选合适的完整课程。",testChoose:"测试哪种语言？",testRuSub:"A0–B2 · 12 道题",testEnSub:"A0–B2 · 12 道题",testZhSub:"HSK1–HSK5 · 12 道题",testBack:"← 返回",resOf:"共 12 道题",resCourseEye:"为你挑选的课程",resName:"你的名字（可选）",resSend:"💬 把结果发送到 WhatsApp",resRetake:"↻ 再测一次",resNote:"按钮会打开带现成消息的 WhatsApp——只需点击发送。老师看到结果后会邀请你上免费试听课。",resReview:"查看你的答案",
+qCount:"第 {n} 题，共 12 题",yourAns:"你的答案",correctAns:"正确答案",tlnRu:"俄语",tlnEn:"英语",tlnZh:"中文",
+courseTpl:"{lang} — {level}，2 个月",courseInfo:"晚上 17:00–21:00 在阿拉木图（Sharipova 街 92 号，2 楼，左侧入口）或线上。第一节试听课免费，30–40 分钟。",
+lvlA0:"A0 — 零基础",lvlA1:"A1 — 初级",lvlA2:"A2 — 基础",lvlB1:"B1 — 中级",lvlB2:"B2 — 中高级",
+lvlH0:"HSK1 以下 — 零基础",lvlH1:"HSK1 — 初级",lvlH2:"HSK2 — 基础",lvlH3:"HSK3 — 中级",lvlH4:"HSK4 — 中高级",lvlH5:"HSK5 — 高级",
+exp0:"你还在起步阶段——这很正常。课程从零开始，先学生活中最需要的句子。",exp1:"你已经有基础：认识简单的词和句子。现在该系统地练习开口说了。",exp2:"日常话题你能听懂也能回答。下一步是说得更流利、更自信。",exp3:"基础不错：大多数情况下你能表达清楚。课程会加强口语和语法。",exp4:"水平比较自信：复杂话题也能讨论。课程会让你说得更自由、更准确。",exp5:"水平很高。课程会打磨复杂文本和自由表达。",
+mTest:"您好！我在 Qadam 网站做了水平测试。",mTestLang:"测试语言",mScore:"分数",mLevel:"水平",mRecCourse:"挑选的课程",mAnswers:"我的答案",mCorrect:"正确答案"});
+Object.assign(T.en,{navTest:"Level test",heroTest:"🎯 Check my level — 2 minutes",testEye:"Level test",testT1:"Find your level",testT2:"in 2 minutes",testLead:"12 questions, from easy to hard. The site counts your answers, works out your level and picks a full course that fits you.",testChoose:"Which language shall we test?",testRuSub:"A0–B2 · 12 questions",testEnSub:"A0–B2 · 12 questions",testZhSub:"HSK1–HSK5 · 12 questions",testBack:"← Back",resOf:"out of 12 questions",resCourseEye:"The course picked for you",resName:"Your name (optional)",resSend:"💬 Send the result to WhatsApp",resRetake:"↻ Take it again",resNote:"The button opens WhatsApp with a ready-made message — just press send. The teacher will see your result and invite you to a free trial lesson.",resReview:"Check your answers",
+qCount:"Question {n} of 12",yourAns:"Your answer",correctAns:"Correct answer",tlnRu:"Russian",tlnEn:"English",tlnZh:"Chinese 中文",
+courseTpl:"{lang} — {level}, 2 months",courseInfo:"Evenings 17:00–21:00 in Almaty (92 Sharipova St, floor 2, entrance on the left) or online. The first trial lesson is free, 30–40 minutes.",
+lvlA0:"A0 — from zero",lvlA1:"A1 — beginner",lvlA2:"A2 — elementary",lvlB1:"B1 — intermediate",lvlB2:"B2 — upper-intermediate",
+lvlH0:"Below HSK1 — from zero",lvlH1:"HSK1 — beginner",lvlH2:"HSK2 — elementary",lvlH3:"HSK3 — intermediate",lvlH4:"HSK4 — upper-intermediate",lvlH5:"HSK5 — advanced",
+exp0:"You are right at the start — that's fine. The course begins from zero, with the first phrases for your life.",exp1:"You have a base: simple words and phrases. Now it's time to learn to speak, step by step.",exp2:"You understand and answer on everyday topics. The next step is speaking freely and with confidence.",exp3:"A good base: you can explain yourself in most situations. On the course we strengthen speaking and grammar.",exp4:"A confident level: you can discuss complex topics too. On the course we add fluency and accuracy.",exp5:"A very high level. On the course we polish complex texts and free speech.",
+mTest:"Hello! I took the level test on the Qadam website.",mTestLang:"Test language",mScore:"Score",mLevel:"Level",mRecCourse:"Course picked for me",mAnswers:"My answers",mCorrect:"correct answer"});
+
+var TEST_Q={
+ru:[
+{q:"Меня ___ Арман.",o:["зовёт","зовут","зову","зовёшь"],a:1},
+{q:"Я ___ в Алматы.",o:["живёт","живёшь","живу","живём"],a:2},
+{q:"Вчера мы ___ в магазин.",o:["ходим","ходит","ходить","ходили"],a:3},
+{q:"У меня нет ___.",o:["времени","время","временем","времена"],a:0},
+{q:"Если завтра будет дождь, мы ___ дома.",o:["остались","останемся","оставаться","остаёшься"],a:1},
+{q:"Я учу русский, ___ работать в Казахстане.",o:["поэтому","но","чтобы","или"],a:2},
+{q:"Книга, ___ лежит на столе, моя.",o:["который","которое","которые","которая"],a:3},
+{q:"Он сказал, что ___ завтра.",o:["придёт","прийти","приходя","пришедший"],a:0},
+{q:"Чем больше я практикуюсь, ___ увереннее говорю.",o:["то","тем","так","тогда"],a:1},
+{q:"Я бы поехал, если бы у меня ___ время.",o:["есть","будет","было","был"],a:2},
+{q:"Несмотря на усталость, он ___ работу до конца.",o:["доводит","доводить","доведя","довёл"],a:3},
+{q:"«Не могли бы вы подсказать…» — это…",o:["вежливая просьба","приказ","запрет","удивление"],a:0}
+],
+en:[
+{q:"I ___ from Kazakhstan.",o:["is","am","are","be"],a:1},
+{q:"She ___ to school every day.",o:["go","going","goes","gone"],a:2},
+{q:"Yesterday we ___ a film.",o:["watch","watches","watching","watched"],a:3},
+{q:"There isn't ___ milk in the fridge.",o:["any","some","many","few"],a:0},
+{q:"I have lived here ___ 2020.",o:["for","since","from","at"],a:1},
+{q:"If it rains tomorrow, we ___ at home.",o:["stayed","stay yesterday","will stay","stays"],a:2},
+{q:"The book ___ is on the table is mine.",o:["who","whom","where","which"],a:3},
+{q:"She asked me where I ___.",o:["lived","lives","living","live yesterday"],a:0},
+{q:"The more you practise, ___ you become.",o:["better","the better","the best","more good"],a:1},
+{q:"I would travel more if I ___ more money.",o:["have","will have","had","has"],a:2},
+{q:"Despite ___ tired, he finished the work.",o:["be","been","to be","being"],a:3},
+{q:"“Would you mind opening the window?” is…",o:["a polite request","an order","a refusal","a promise"],a:0}
+],
+zh:[
+{q:"我___学生。",o:["有","是","在","和"],a:1},
+{q:"他每天___学校。",o:["了","的","去","吗"],a:2},
+{q:"我想喝___水。",o:["一本","一条","一张","一杯"],a:3},
+{q:"昨天我___了一部电影。",o:["看","听","说","读"],a:0},
+{q:"他比我___。",o:["很高","高","最高","高高"],a:1},
+{q:"我把书___桌子上。",o:["是","有","放在","去"],a:2},
+{q:"虽然很累，___他还是完成了工作。",o:["所以","因为","如果","但是"],a:3},
+{q:"这本书我已经看___了。",o:["完","着","地","得"],a:0},
+{q:"只要努力，___能成功。",o:["才","就","也","还"],a:1},
+{q:"他不但会说中文，___会写汉字。",o:["但是","或者","而且","因为"],a:2},
+{q:"与其等别人帮忙，不如___。",o:["别人做","不做","等他","自己做"],a:3},
+{q:"“一举两得”是什么意思？",o:["做一件事得到两种好处","一次做两件事","两个人一起做事","做事很快"],a:0}
+]};
+var testState={lang:null,idx:0,answers:[],done:false,lock:false};
+function testBand(score,tl){
+  if(tl==="zh"){if(score<=2)return 0;if(score<=4)return 1;if(score<=6)return 2;if(score<=8)return 3;if(score<=10)return 4;return 5;}
+  if(score<=2)return 0;if(score<=5)return 1;if(score<=7)return 2;if(score<=9)return 3;return 4;
+}
+function testScore(){var qs=TEST_Q[testState.lang],s=0;for(var i=0;i<qs.length;i++)if(testState.answers[i]===qs[i].a)s++;return s;}
+function levelLabel(band,tl){var t=T[lang];return tl==="zh"?t["lvlH"+band]:t["lvl"+["A0","A1","A2","B1","B2"][band]];}
+function courseName(band,tl){var t=T[lang];return t.courseTpl.replace("{lang}",t["tln"+tl.charAt(0).toUpperCase()+tl.slice(1)]).replace("{level}",levelLabel(band,tl));}
+function renderTest(){
+  var start=document.getElementById("test-start"),quiz=document.getElementById("test-quiz"),res=document.getElementById("test-result");
+  if(!start)return;
+  if(!testState.lang){start.hidden=false;quiz.hidden=true;res.hidden=true;return;}
+  var t=T[lang],qs=TEST_Q[testState.lang];
+  start.hidden=true;
+  if(testState.done){
+    quiz.hidden=true;res.hidden=false;
+    var score=testScore(),band=testBand(score,testState.lang);
+    document.getElementById("res-score").textContent=score+" / 12";
+    document.getElementById("res-level").textContent=levelLabel(band,testState.lang);
+    document.getElementById("res-explain").textContent=t["exp"+band];
+    document.getElementById("res-course").textContent=courseName(band,testState.lang);
+    document.getElementById("res-course-info").textContent=t.courseInfo;
+    var list=document.getElementById("res-review-list");list.innerHTML="";
+    qs.forEach(function(item,i){
+      var ok=testState.answers[i]===item.a;
+      var row=document.createElement("div");row.className="review-item";
+      var mark=document.createElement("span");mark.className="mark "+(ok?"ok":"no");mark.textContent=ok?"✓":"✗";
+      var box=document.createElement("div");
+      var rq=document.createElement("div");rq.className="rq";rq.textContent=(i+1)+". "+item.q;
+      var ra=document.createElement("div");ra.className="ra";
+      ra.textContent=t.yourAns+": "+item.o[testState.answers[i]];
+      if(!ok){var b=document.createElement("b");b.textContent=" · "+t.correctAns+": "+item.o[item.a];ra.appendChild(b);}
+      box.appendChild(rq);box.appendChild(ra);row.appendChild(mark);row.appendChild(box);list.appendChild(row);
+    });
+    var name=document.getElementById("res-name").value.trim();
+    var lines=[t.mTest];
+    if(name)lines.push(t.mName+": "+name);
+    lines.push(t.mTestLang+": "+t["tln"+testState.lang.charAt(0).toUpperCase()+testState.lang.slice(1)]);
+    lines.push(t.mScore+": "+score+" / 12");
+    lines.push(t.mLevel+": "+levelLabel(band,testState.lang));
+    lines.push(t.mRecCourse+": "+courseName(band,testState.lang));
+    lines.push("");lines.push(t.mAnswers+":");
+    qs.forEach(function(item,i){
+      var ok=testState.answers[i]===item.a;
+      lines.push((i+1)+". "+item.q+" — "+item.o[testState.answers[i]]+(ok?" ✓":" ✗ ("+t.mCorrect+": "+item.o[item.a]+")"));
+    });
+    document.getElementById("res-send").href=waHref(lines.join("\n"));
+    return;
+  }
+  res.hidden=true;quiz.hidden=false;
+  var item=qs[testState.idx];
+  document.getElementById("test-lang-name").textContent=t["tln"+testState.lang.charAt(0).toUpperCase()+testState.lang.slice(1)];
+  document.getElementById("test-qcount").textContent=t.qCount.replace("{n}",testState.idx+1);
+  document.getElementById("test-progress").style.width=Math.round(testState.idx/qs.length*100)+"%";
+  document.getElementById("test-question").textContent=item.q;
+  document.getElementById("test-back").style.visibility=testState.idx===0?"hidden":"visible";
+  var opts=document.getElementById("test-options");opts.innerHTML="";
+  item.o.forEach(function(text,i){
+    var b=document.createElement("button");b.type="button";b.className="test-opt"+(testState.answers[testState.idx]===i?" sel":"");b.textContent=text;
+    b.addEventListener("click",function(){
+      if(testState.lock)return;testState.lock=true;
+      testState.answers[testState.idx]=i;renderTest();
+      setTimeout(function(){
+        testState.lock=false;testState.idx++;
+        if(testState.idx>=qs.length){testState.done=true;renderTest();document.getElementById("test-card").scrollIntoView({behavior:"smooth",block:"start"});}
+        else renderTest();
+      },320);
+    });
+    opts.appendChild(b);
+  });
+}
+document.querySelectorAll("[data-test-lang]").forEach(function(b){b.addEventListener("click",function(){
+  testState={lang:b.getAttribute("data-test-lang"),idx:0,answers:[],done:false,lock:false};renderTest();
+})});
+document.getElementById("test-back").addEventListener("click",function(){
+  if(testState.idx>0){testState.idx--;renderTest();}
+});
+document.getElementById("res-retake").addEventListener("click",function(){
+  testState={lang:null,idx:0,answers:[],done:false,lock:false};
+  document.getElementById("res-name").value="";renderTest();
+  document.getElementById("test-card").scrollIntoView({behavior:"smooth",block:"start"});
+});
+document.getElementById("res-name").addEventListener("input",function(){if(testState.done)renderTest();});
 setLang("kk");
 </script>
 </body>
